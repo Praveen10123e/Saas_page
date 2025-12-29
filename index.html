@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vectra – Student Workspace</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#f8fafc;
+  --surface:#ffffff;
+  --text:#0f172a;
+  --muted:#64748b;
+  --brand:#111827;
+  --accent:#2563eb;
+  --radius:18px;
+  --shadow:0 30px 60px rgba(15,23,42,.12);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:'Inter',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+a{text-decoration:none;color:inherit}
+
+/* NAV */
+nav{
+  position:sticky;top:0;z-index:10;
+  background:rgba(248,250,252,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid #e5e7eb;
+}
+.nav-inner{
+  max-width:1200px;
+  margin:auto;
+  padding:16px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.logo{font-weight:700}
+.nav-links{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+.btn{
+  padding:10px 16px;
+  background:#000;
+  color:#fff;
+  border-radius:999px;
+  font-size:14px;
+}
+
+/* HERO */
+.hero{
+  max-width:1200px;
+  margin:70px auto;
+  padding:0 20px;
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:60px;
+  align-items:center;
+}
+.hero h1{
+  font-size:44px;
+  line-height:1.1;
+  letter-spacing:-1.4px;
+}
+.hero p{color:var(--muted);margin:18px 0}
+.hero-actions{display:flex;gap:14px}
+
+/* FLOATING STATS */
+.float-wrap{position:relative}
+.card-float{
+  position:absolute;
+  background:var(--surface);
+  padding:18px;
+  border-radius:16px;
+  box-shadow:var(--shadow);
+  animation:float 6s ease-in-out infinite;
+  font-size:14px;
+}
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-14px)}
+}
+
+/* SECTIONS */
+.section{
+  max-width:1200px;
+  margin:120px auto;
+  padding:0 20px;
+}
+.section-title{
+  font-size:30px;
+  letter-spacing:-1px;
+  margin-bottom:40px;
+}
+
+/* DASHBOARD */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:24px;
+}
+.card{
+  background:var(--surface);
+  padding:26px;
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  transition:.3s;
+}
+.card:hover{transform:translateY(-8px)}
+.metric{
+  font-size:36px;
+  font-weight:700;
+}
+
+/* CASE STUDY */
+.case{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+
+/* PRICING */
+.price{font-size:42px;font-weight:700}
+
+/* FOOTER */
+footer{
+  padding:60px 20px;
+  text-align:center;
+  color:var(--muted);
+  border-top:1px solid #e5e7eb;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero,.case{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="logo">Vectra</div>
+    <div class="nav-links">
+      <a>Features</a>
+      <a>Dashboard</a>
+      <a>Students</a>
+      <a>Pricing</a>
+    </div>
+    <a class="btn">Get Started</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <h1>Stay on top of your student life — without burnout</h1>
+    <p>Vectra helps students track study time, tasks, attendance, and goals — all in one focused workspace.</p>
+    <div class="hero-actions">
+      <a class="btn">Start for free</a>
+      <a class="btn" style="background:#e5e7eb;color:#111">View dashboard</a>
+    </div>
+  </div>
+
+  <div class="float-wrap">
+    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1200">
+    <div class="card-float" style="top:-20px;left:-20px">
+      <strong>6.4 hrs</strong><br>Daily study focus
+    </div>
+    <div class="card-float" style="bottom:-20px;right:-20px">
+      <strong>92%</strong><br>Task completion
+    </div>
+  </div>
+</section>
+
+<!-- DASHBOARD -->
+<section class="section">
+  <h2 class="section-title">Your academic dashboard, simplified</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="metric">120+</div>
+      <p>Study sessions tracked</p>
+    </div>
+    <div class="card">
+      <div class="metric">85%</div>
+      <p>Attendance consistency</p>
+    </div>
+    <div class="card">
+      <div class="metric">2×</div>
+      <p>Better time management</p>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDY -->
+<section class="section case">
+  <div>
+    <h2>How a 2nd-year student improved consistency</h2>
+    <p>Using Vectra, students gain clarity over deadlines, habits, and daily focus — reducing last-minute stress.</p>
+    <p><strong>Result:</strong> Higher consistency, better scores, calmer routine.</p>
+  </div>
+  <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?q=80&w=1200">
+</section>
+
+<!-- PRICING -->
+<section class="section">
+  <h2 class="section-title">Student-friendly pricing</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Free</h3>
+      <div class="price">₹0</div>
+      <p>Core tracking tools</p>
+    </div>
+    <div class="card">
+      <h3>Pro</h3>
+      <div class="price">₹199/mo</div>
+      <p>Advanced analytics & goals</p>
+    </div>
+    <div class="card">
+      <h3>Campus</h3>
+      <div class="price">Custom</div>
+      <p>For colleges & clubs</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Built for students · Designed for focus · © 2025 Vectra
+</footer>
+
+</body>
+</html>
